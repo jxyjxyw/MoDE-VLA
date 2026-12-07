@@ -1,0 +1,11 @@
+# Preserve upstream RL APIs and naming; check syntax/import correctness and format
+# all vendored Python. MoDE-owned loaders use the repository's stricter rules in CI.
+line-length = 120
+target-version = "py311"
+
+[lint]
+select = ["E4", "E7", "E9", "F"]
+
+[lint.per-file-ignores]
+# Isaac Lab must be imported after AppLauncher starts the simulator.
+"rl_isaaclab/scripts/train.py" = ["E402"]

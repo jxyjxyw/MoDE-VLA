@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+outputs/
+logs/
+rl_isaaclab/assets/SharpaWave/
+
+# Include the authorized apple assets despite the parent repository assets rule.
+!rl_isaaclab/assets/
+!rl_isaaclab/assets/apple_collection/
+!rl_isaaclab/assets/apple_collection/**

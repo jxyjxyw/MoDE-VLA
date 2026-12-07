@@ -1,0 +1,68 @@
+{
+  "dataset": {
+    "repo_id": "your-org/your-dataset",
+    "dataset_root": "/path/to/your/lerobot-dataset",
+    "assets": {
+      "assets_dir": "./assets/mode_vla",
+      "asset_id": "your-dataset-rl-train"
+    },
+    "episodes": null,
+    "image_keys": [
+      "observation.images.front",
+      "observation.images.left_wrist",
+      "observation.images.right_wrist"
+    ],
+    "state_key": "observation.state",
+    "action_key": "action",
+    "force_key": "observation.force",
+    "tactile_key": "observation.tactile",
+    "prompt_from_task": true,
+    "default_prompt": null,
+    "delta_actions": true,
+    "normalization_std_floor": 0.1,
+    "rl_control_key": "action.rl_control",
+    "rl_control_threshold": null
+  },
+  "model": {
+    "action_dim": 128,
+    "action_horizon": 50,
+    "max_token_len": 48,
+    "force_dim": 14,
+    "tactile_dim": 60,
+    "num_arms": 2,
+    "hand_dof": 22,
+    "motor_dof": 5,
+    "limoe_num_experts": 8,
+    "limoe_num_top_k": 1,
+    "rl_control_index": 63,
+    "hand_loss_weight": 1.0,
+    "architecture": "paper_v1"
+  },
+  "pretrained_params": "gs://openpi-assets/checkpoints/pi0_base/params",
+  "training": {
+    "exp_name": "my-mode-rl-run",
+    "checkpoint_base_dir": "./checkpoints",
+    "num_train_steps": 60000,
+    "batch_size": 32,
+    "seed": 42,
+    "fsdp_devices": 1,
+    "num_workers": 8,
+    "save_interval": 1000,
+    "keep_period": 5000,
+    "log_interval": 100,
+    "ema_decay": null,
+    "wandb_enabled": false,
+    "overwrite": false,
+    "resume": false
+  },
+  "lr_schedule": {
+    "warmup_steps": 1000,
+    "peak_lr": 2.5e-05,
+    "decay_lr": 2.5e-06
+  },
+  "optimizer": {
+    "weight_decay": 1e-10,
+    "clip_gradient_norm": 1.0
+  },
+  "variant": "mode_vla_rl"
+}

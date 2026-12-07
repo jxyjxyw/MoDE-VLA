@@ -1,0 +1,92 @@
+{
+  "repository": "apple_rotation_rl",
+  "commit": "47c7e9ceda599fc89f3e15f37f40d8b7b7897ede",
+  "upstream_project": {
+    "repository": "https://github.com/sharpa-robotics/sharpa-rl-lab",
+    "relationship": "Official Sharpa RL foundation; bundled code comes from the apple_rotation_rl adaptation recorded above"
+  },
+  "external_robot_assets": {
+    "official_repository": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml",
+    "training_hand_usd_source": "https://github.com/sharpa-robotics/sharpa-rl-lab/tree/95ccda3d948801bb5da4cb7ffea766e03067a63b/assets/SharpaWave"
+  },
+  "license": "Apache-2.0 for company-owned code and assets; third-party terms in NOTICE",
+  "authorization_confirmed": "2026-12-04",
+  "original_sha256": {
+    ".gitignore": "fec369cc6dda134ca4cba7ec3099fec3f56bb3d72bc139428713e1a59dfcf40d",
+    "LICENSE": "210678eb4b197a518466b3bd1ccafc88c490aea506b9e17bb20456315c083491",
+    "README.md": "2f82883af7a4250162d7bf8672680b5520c3acc282d19a10c530117a4992326d",
+    "pyproject.toml": "3e774bcecbb6745d8dfec10fcfeb0e7ee95e92f946aea247f4f2e3d40c3da6c0",
+    "rl_isaaclab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/algo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/algo/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/algo/models/models.py": "2648968d2505b853f319e909fad8ef59dc7436791bd9e460862bd7e4c2e024f5",
+    "rl_isaaclab/algo/models/running_mean_std.py": "98f63931433654b217535e535be4cd899af2c041a89071ab9fed1db87443a5c8",
+    "rl_isaaclab/algo/padapt/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/algo/padapt/padapt.py": "a905ec07f61b4d0b96b04711725d27128a46babb4b763ee1eddfa6a236172193",
+    "rl_isaaclab/algo/ppo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/algo/ppo/experience.py": "3bd3139e8464a3b94e59f9c0363ca9523cf119b7c173b4c8b23a8c3a33aa645c",
+    "rl_isaaclab/algo/ppo/ppo.py": "4efe9795a9aafa481f9eaf08b8361f67ffc04ae544031038c0652fb75f032d8d",
+    "rl_isaaclab/assets/apple_collection/apple-photogrammetry/usd/apple.usd": "b7fece38a0a134849376b341880284ab30f1e0f52b696382ebbd0163711f879f",
+    "rl_isaaclab/assets/apple_collection/apple-photogrammetry/usd/textures/dummy.png": "b4110b23a08edf64e748c30dafd51837df785c878207293be751286916e8efb2",
+    "rl_isaaclab/assets/apple_collection/apple_0/usd/apple.usd": "04421cf581ef5f663836c1346bc0e14a3380e40761c3235a75dbd28bb4cada2b",
+    "rl_isaaclab/assets/apple_collection/apple_1/usd/apple.usd": "7813401a17d93f80e49d1809653b1328822c85ea41e78878554d1cf43b085c82",
+    "rl_isaaclab/assets/apple_collection/apple_1/usd/textures/apple2.jpg": "1facc63adb172c8f8f031956dde9a2bbf94d7fc8c389bf2b5d4ec0ee1920ce51",
+    "rl_isaaclab/assets/apple_collection/apple_2/usd/apple.usd": "83e05972cea2a15d43332f8965ff069b86a98d1946cd6e5e0b33bce140b2d365",
+    "rl_isaaclab/assets/apple_collection/apple_3/usd/apple.usd": "04421cf581ef5f663836c1346bc0e14a3380e40761c3235a75dbd28bb4cada2b",
+    "rl_isaaclab/assets/apple_collection/tasty-green-apple/usd/apple.usd": "45ccc84ce1b8404e55a90ab571c8e145a4d827284b29b44dedaf565dd5a0aa12",
+    "rl_isaaclab/cache/deploy_init_traj.npy": "9aef71d31d65329a131fa97752d0fbed796a225af980e4391e0b6a2e19719d7d",
+    "rl_isaaclab/cache/sharpa_grasp_linspace_0.07-0.08-8_usd_6.npy": "e730c1e94de296520a520581c85dcba6327ee2392e91f94d8c3f1d8fa0af0e29",
+    "rl_isaaclab/scripts/deploy.py": "c620227a8276d88e2f90a2a11986ba6b2228b2f620508677f95411434a0bce42",
+    "rl_isaaclab/scripts/train.py": "a2d2c6b2a01901cb8e9197abd8dd82d72fd03079f922132cba4fe895dbe58dd6",
+    "rl_isaaclab/scripts/wave_hardware.py": "412ca0cae56d668ee8707621d1f295aff8ef7b079a03cab06e144fb44a281185",
+    "rl_isaaclab/tasks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/tasks/inhand_rotate/__init__.py": "4f9eee451934ec57bd080ccf5c0e7584ee6c9abe78db846dd62158be0dbac36f",
+    "rl_isaaclab/tasks/inhand_rotate/agents/__init__.py": "3849c25159e7b4008f874ddf36ce21caac46a31b171431160552550494293d1a",
+    "rl_isaaclab/tasks/inhand_rotate/agents/ppo_cfg.yaml": "fe1a62a320ca61ae299d8245cc04bfdf949b049d79e1f9d681a730f8b79e4eff",
+    "rl_isaaclab/tasks/inhand_rotate/sharpa_wave_env.py": "f2c6abddd4aa95204d2d39a4cefe494b5a25914645f0dd2a99497110aebe2ef0",
+    "rl_isaaclab/tasks/inhand_rotate/sharpa_wave_env_cfg.py": "173ee3f9b45e4511cf84677927457e367121c49e19146e90c721ac63d7db9719",
+    "rl_isaaclab/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rl_isaaclab/utils/misc.py": "4ca6ed295babe2be213052fc831d2d2c2d1f20248f931cc7cd062e5e3e963030",
+    "rl_isaaclab/utils/modified_events.py": "188d99e006e67de2255177a6b2650ea92c4935f229344ff3522f1c5d719594ae",
+    "rl_isaaclab/wrapper/sharpa_wave_env_wrapper.py": "27c593379b33cac24d2b6926ac367e33a4cc4b04ade8acd642e1ff0ea65740c7"
+  },
+  "local_changes": {
+    "LICENSE": "Apache-2.0 authorized release",
+    "README.md": "Package overview and attribution; usage instructions consolidated in docs/mode_vla_rl_deployment.md",
+    "pyproject.toml": "Runtime/train dependency separation",
+    "rl_isaaclab/algo/models/models.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/algo/models/running_mean_std.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/algo/padapt/padapt.py": "Notice reference, formatting and constant f-string simplification; runtime behavior unchanged",
+    "rl_isaaclab/algo/ppo/experience.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/algo/ppo/ppo.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/scripts/train.py": "Deployment metadata written after simulator initialization; ProprioAdapt requires explicit finite negative --student-gravity-z, applies fixed downward gravity and disables the curriculum before saving config/creating the environment; PPO gravity behavior is unchanged",
+    "rl_isaaclab/tasks/inhand_rotate/sharpa_wave_env.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/tasks/inhand_rotate/sharpa_wave_env_cfg.py": "Comment/format cleanup; duplicate apple_3 USD mapped to byte-identical apple_0 in original cache slot 3, preserving all six cache slots",
+    ".gitignore": "Track bundled apple assets while keeping external SharpaWave hand assets ignored",
+    "rl_isaaclab/scripts/wave_hardware.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/scripts/deploy.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/wrapper/sharpa_wave_env_wrapper.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/utils/misc.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/utils/modified_events.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged",
+    "rl_isaaclab/tasks/inhand_rotate/__init__.py": "License reference, comments and formatting cleanup; unused imports removed where applicable; algorithm unchanged"
+  },
+  "added_files": [
+    "NOTICE",
+    "SOURCE.json",
+    "rl_isaaclab/contracts.py",
+    "rl_isaaclab/student.py",
+    "rl_isaaclab/scripts/export_student.py",
+    "ruff.toml"
+  ],
+  "deduplicated_assets": {
+    "rl_isaaclab/assets/apple_collection/apple_3/usd/apple.usd": "rl_isaaclab/assets/apple_collection/apple_0/usd/apple.usd"
+  },
+  "original_asset_slots": [
+    "tasty-green-apple",
+    "apple_1",
+    "apple_2",
+    "apple_3",
+    "apple_0",
+    "apple-photogrammetry"
+  ]
+}

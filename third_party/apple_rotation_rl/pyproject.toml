@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharpawave-apple-rotation-rl"
+version = "1.0.0"
+description = "Isaac Lab training for SharpaWave in-hand apple rotation"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+readme = "README.md"
+dependencies = ["torch", "numpy", "PyYAML"]
+
+[project.optional-dependencies]
+train = ["gymnasium", "hydra-core", "tensorboardX"]
+
+[tool.setuptools.packages.find]
+include = ["rl_isaaclab*"]
+exclude = ["rl_isaaclab.assets*", "rl_isaaclab.cache*"]
+
+[tool.setuptools.package-data]
+rl_isaaclab = ["assets/apple_collection/*/usd/apple.usd", "assets/apple_collection/*/usd/textures/*.jpg", "assets/apple_collection/*/usd/textures/*.png", "cache/*.npy", "tasks/inhand_rotate/agents/*.yaml"]

@@ -1,0 +1,28 @@
+MoDE-VLA is based on Physical Intelligence openpi, base revision
+981483dca0fd9acba698fea00aa6e52d56a66c58 (Apache License 2.0).
+https://github.com/Physical-Intelligence/openpi
+
+The LIMoE implementation uses Google Flaxformer routing/expert components and
+encoder code adapted from google-research/vision_transformer. Google copyright
+and Apache-2.0 notices are retained in the source. Flaxformer is pinned as a
+submodule; consult its LICENSE and the licenses of its dependencies.
+https://github.com/google/flaxformer
+https://github.com/google-research/vision_transformer
+
+Other third-party components, pretrained weights and datasets retain their own
+licenses. Their inclusion as dependencies or references does not relicense them.
+Apple rotation RL company-owned source and bundled assets are included under
+Apache-2.0 by authorization confirmed on 2026-12-04. Additional MIT/BSD terms and
+copyright notices are preserved in third_party/apple_rotation_rl/NOTICE.
+
+The apple-rotation RL implementation builds on Sharpa's official Sharpa RL Lab,
+with apple-task and MoDE-VLA integration adaptations:
+https://github.com/sharpa-robotics/sharpa-rl-lab
+The bundled adaptation's source revision and file hashes are recorded in
+third_party/apple_rotation_rl/SOURCE.json.
+
+Sharpa provides robot descriptions (URDF, USD and MJCF/XML) and mesh assets in
+its official robot-assets repository:
+https://github.com/sharpa-robotics/sharpa-urdf-usd-xml
+The RL deployment guide identifies the hand USD used by the training recipe.
+External robot assets retain their upstream licenses and attribution notices.
